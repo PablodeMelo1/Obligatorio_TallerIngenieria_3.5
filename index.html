@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Barberia">
+    <title>Barberia</title>
+    <link rel="stylesheet" href="estilos.css" type="text/css">
+    <link href="https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <header>
+        <figure><img src="img/logo.png" alt="LogoBarberia" title="Logo"></figure>
+        <nav id="inicio">
+            <ul>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#reservas" id="btnReservas">Reservas</a></li>
+                <li><a href="#Personal" id="btnPersonal">Personal</a></li>
+                <li><a href="#contacto" id="btnContacto">Contacto</a></li>
+                <li><button class="boton-especial" id="admin">admin</button></li>
+
+            </ul>
+        </nav>
+    </header>
+    <div id="PrimeraImagen">
+        <section id="Primero">
+            <article>
+                <h1>Barberia Estilo Clasico</h1>
+                <p class="blanco"> TRADICION Y ESTILO EN CADA CORTE
+                </p>
+            </article>
+        </section>
+    </div>
+
+    <div id="servicios">
+        <h2 id="servicios">Servicios</h2>
+        <section id="Barberos" class="centrado">
+
+            <article>
+                <img src="img/clasico.jpg" alt="Foto de Corte Clasico">
+                
+                <div class="contenido-servicios">
+                <h3>Corte Clasico</h3>
+                <ul>
+                    <li>se caracteriza por líneas limpias, prolijas y simétricas, 
+                        ideal para quienes buscan un estilo elegante y profesional. </li>
+                    <li>$ 400</li>
+
+                </ul>
+                </div>
+            </article>
+            <article>
+                <img src="img/moderno.jpg" alt="Foto de Corte Moderno">
+                <div class="contenido-servicios">
+                <h3>Corte Moderno</h3>
+                <ul>
+                    <li>combina tendencia, creatividad y personalidad. Incluye estilos como el fade alto, undercut, mullet o diseños con navaja</li>
+                    <li>$ 500</li>
+                </ul>
+                </div>
+            </article>
+            <article>
+                <img src="img/color.jpg" alt="Juan">
+                
+                <div class="contenido-servicios">
+                <h3>Colorista</h3>
+                <ul>
+                    <li>desde mechas sutiles hasta cambios de tono completos o decoloraciones extremas</li>
+                    <li>$780</li>
+                </ul>
+                </div>
+            </article>
+
+
+        </section>
+    </div>
+    
+    <div class="color" id="reservas">
+        <h2 id="h2form"> Reservas</h2>
+        <form action="archivo.php" method="get" autocomplete="on" class="centrado">
+            <div class="formulario">
+                <label for="nombre">Nombre y Apellido</label>
+                <input type="text" name="nombre" id="nombre" placeholder="Pedro Perez">
+                <label for="mail">Correo electrónico</label>
+                <input type="email" name="mail" id="mail" placeholder="pedrop@gmail.com">
+            </div>
+            <div class="formulario">
+                <label for="celular">Celular</label>
+                <input type="celular" name="tel" id="celular" placeholder="098201201">
+                <label for="quien">¿Con quién de nuestro staff?</label>
+                <select name="quien" id="quien">
+                    <option value="JAVIER">JAVIER</option>
+                    <option value="JUAN">JUAN</option>
+                    <option value="NICO">NICO</option>
+                    <option value="PEDRO">PEDRO</option>
+                </select>
+            </div>
+            <div class="formulario">
+                <label for="servicio">Servicio:</label>
+                <select name="servicio" id="servicio">
+                    <option value="color">Color</option>
+                    <option value="clasico">Corte clasico</option>
+                    <option value="moderno">Corte Moderno</option>
+                </select>
+                <label for="fecha">Fecha del turno:</label>
+                <input type="date" id="fecha" name="fecha" required>
+                <label for="hora">Hora del turno:</label>
+                <select id="hora" required>
+                </select>
+                <button id="submit-reserva" type="button" class="activo-small">RESERVAR</button>
+                <div id="mensajeReserva" style="color: red;"></div>
+            </div>
+
+
+        </form>
+    </div>
+
+
+    <div id="personal">
+        <h2 id="Personal">Nuestros Barberos</h2>
+        <section id="Barberos" class="centrado">
+
+            <article>
+                <img src="img/Javier.avif" alt="Foto de Javier">
+                <div class="contenido-servicios">
+                <h3>Javier Doms</h3>
+                <ul>
+                    <li>Corte artístico diez años de experiencia, comenzó su camino desde joven, 
+                        aprendiendo el oficio en una pequeña barbería de barrio, donde entendió que 
+                        cortar el pelo no es solo técnica, sino también atención, dedicación y conexión con las personas.</li>
+                </ul>
+                </div>
+                
+            </article>
+            <article>
+                <img src="img/Nico.jpg" alt="Nico Barbero">
+                <div class="contenido-servicios">
+                <h3>Nico Ball</h3>
+                <ul>
+                    <li>Corte y arreglo de barba apasionado del estilo masculino, un artesano de las tijeras 
+                        y un verdadero anfitrión de cada corte, con 15 años de experiencia.</li>
+                </ul>
+                </div>
+            </article>
+            <article>
+                <img src="img/Juan.jpg" alt="Juan">
+
+                <div class="contenido-servicios">
+                <h3>Juan Revello</h3>
+                <ul>
+                    <li> Colorista con cinco años de experiencia, formada en academias locales y perfeccionada en 
+                        salones reconocidos como “Estudio Urban Hair” y “Color & Arte”. Especialista en colorimetría
+                         avanzada, balayage, iluminaciones, fantasías y corrección de color.</li>
+                </ul>
+                </div>
+            </article>
+            <article>
+                <img src="img/Pedro.jpg" alt="Pedro">
+                <div class="contenido-servicios">
+                <h3>Pedro Rodriguez</h3>
+                <ul>
+                    <li>Corte clásico. Trabajó en salones familiares como “Grandes Estilos” y  “Corte & Estilo”, donde se especializó 
+                        en cortes clásicos, modernos y creativos.</li>
+                    
+                </ul>
+                </div>
+            </article>
+            
+        </section>
+        <section id="trabajos" class="centrado">
+            <h2 id="Personal">Nuestros trabajos</h2>
+            <article class="galeria">
+                <img src="img/t1.jpg" alt="Imagen 1">
+                <img src="img/t2.jpg" alt="Imagen 2">
+                <img src="img/t3.jpg" alt="Imagen 3">
+                <img src="img/t4.jpg" alt="Imagen 4">
+                <img src="img/t5.jpg" alt="Imagen 5">
+                <img src="img/t6.jpg" alt="Imagen 6">
+
+            </article>
+
+        </section>
+    </div>
+
+
+    <div id="listadoReservas" style="color: 'black'">
+        <h2>Listado de Reservas</h2>
+        <table id="tablaReservas">
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th class="ocultar-en-mobile">Correo</th>
+                    <th class="ocultar-en-mobile">Teléfono</th>
+                    <th>Barbero</th>
+                    <th>Servicio</th>
+                    <th>Fecha</th>
+                    <th>Hora</th>
+                </tr>
+            </thead>
+            <tbody id="reservasBody">
+                <!-- Las reservas se agregarán aquí dinámicamente -->
+
+            </tbody>
+        </table>
+    </div>
+
+    <div class="color" id="login">
+        <div id="login-content">
+            <h2>ADMINISTRADOR</h2>
+            <form action="" method="get">
+                <div class="formulario">
+
+                    <label for="usuario">Usuario</label>
+                    <input type="text" name="usuario" id="usuario">
+                    <label for="clave">Contraseña</label>
+                    <input type="password" name="clave" id="clave">
+                    <button type="submit">Iniciar Sesión</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+
+
+    <div id="contacto">
+        <div class="info-contacto">
+            <h2>CONTACTO</h2>
+
+            <ul>
+                <li>
+                    <p><strong>Dirección:</strong> Cuareim 1451</p>
+                </li>
+                <li>
+                    <p><strong>Teléfono:</strong> 24095640</p>
+                </li>
+                <li>
+                    <p><strong>WhatsApp:</strong> 098780125</p>
+                </li>
+            </ul>
+
+
+        </div>
+
+        <div class="mapa-contacto">
+                <iframe
+                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3272.1040413928554!2d-56.19316189092865!3d-34.903838473293014!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x959f8032f2ec6a2b%3A0x20fd10ea401868bf!2sUniversidad%20ORT%20Uruguay%20-%20Campus%20Centro!5e0!3m2!1ses-419!2suy!4v1754609423555!5m2!1ses-419!2suy" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+        </div>
+
+
+    </div>
+
+    <button id="volver" style="display: none; ">Volver</button>
+
+
+    <footer id="footer">
+
+        <div class="footer-contenido">
+            <a href="#"><img src="img/faceBook_.png" alt="Logo de facebook"></a>
+            <a href="#"><img src="img/Insta_.png" alt="Logo de Instagram"></a>
+            <a href="#"><img src="img/tiktok_.png" alt="Logo de TikTok"></a>
+        </div>
+
+    </footer>
+
+
+
+
+    <script src="sistema.js"></script>
+    <script src="barberia.js"></script>
+
+
+</body>
+
+</html>
